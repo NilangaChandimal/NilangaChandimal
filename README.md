@@ -1,95 +1,84 @@
-# 👋 Nilanga Chandimal | Software Engineer
+# 👋 Hi, I'm Nilanga Chandimal | Full-Stack Software Engineer
 
-![Profile Views](https://komarev.com/ghpvc/?username=nilangachandimal&label=Profile%20views&color=0e75b6&style=flat)
-[![Linkedln](https://img.shields.io/badge/Linkedln-Nilanga_Chandimal-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/nilanga-chandimal-19852a269)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-000?style=flat-square&logo=vercel&logoColor=white)](https://nilanga.vercel.app/)
+![Profile Views](https://komarev.com/ghpvc/?username=nilangachandimal&label=Profile%20views&color=0e75b6&style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nilanga_Chandimal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nilanga-chandimal)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nilanga.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://nilanga.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nilangachandimal1111@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0770714587-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/0770714587)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+94_77_071_4587-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/94770714587)
 
 ## 💼 Professional Overview
 
-Dynamic and results-driven **Software Engineer** with a B.Sc. (Hons) in Computer Science and a proven track record of architecting scalable full-stack applications using Laravel, Vue.js, and the MERN stack. Expert in automating complex business workflows, integrating AI-driven solutions, and managing large-scale multi-vendor e-commerce API integrations. Strong technical background in DevOps, specializing in Linux (Ubuntu) server administration, Nginx/Docker environments, and CI/CD pipelines via GitHub Actions. A proactive problem-solver passionate about delivering robust digital solutions that drive operational efficiency and innovation.
+Full-Stack Software Engineer with a **B.Sc. (Hons) in Computer Science (Second Class)** and hands-on experience architecting, building, and shipping production enterprise systems. Currently leading a team of 4 developers delivering concurrent ERP, HRIS, Payroll, CRM, and e-commerce platforms using **Laravel**, **Vue.js**, **Inertia.js**, and **Flutter**. Strong operational focus on **Linux (Ubuntu)** server administration, **Docker**, **Nginx**, and automated **CI/CD pipelines (GitHub Actions)** for reliable, zero-downtime deployments.
 
 ## 🔍 About Me
 
-- 🎓 B.Sc. (Honours) in Computer Science (Second Class) from Eastern University, Sri Lanka
-- 💻 Software Engineer at WebCeylon (PVT) LTD & Freelance Developer at Ryefield Books
-- 🌱 Expanding expertise in Mobile App Development (eHRIS App), Flutter, and Dart
-- 🔭 Focused on Full-Stack Architecture, AI Integrations, and DevOps Automation
-- 💡 Passionate about Headless E-commerce Platforms and large-scale ERP/CRM systems
-- ⚡ Fun fact: Prefer to be called Nilanga
+- 🎓 **Education:** B.Sc. (Honours) in Computer Science (Second Class) — Eastern University, Sri Lanka
+- 💻 **Current Role:** Software Engineer & Team Lead at **WebCeylon (Pvt) Ltd**
+- 📱 **Mobile & Web:** Building scalable Laravel REST APIs, Vue.js/Inertia.js frontends, and production Flutter Android apps
+- 🐳 **Infrastructure:** Managing Linux/Docker environments, server-to-server integrations, and automated CI/CD workflows
+- 🌍 **Availability:** Based in Sri Lanka — Open to Full-Stack Software Engineer roles (Remote & Hybrid)
 
 ## 🛠️ Work Experience
 
-- **Software Engineer @ WebCeylon (PVT) LTD (2026 Jan - Present):** Leading the development of enterprise-grade ERP, HR, CRM, and Payroll systems. Currently developing the "eHRIS" mobile application. Implemented automated CI/CD pipelines and complex third-party APIs.
-- **Software Engineer @ Ryefield Books - Freelance (2025 Jun - Present):** Developing and maintaining large-scale API integrations for global multi-vendor e-commerce marketplaces (Amazon, eBay, Temu). Managing server-side deployments and background automation jobs.
-- **Trainer & System Developer Internship @ eSupport Technology (2024 Dec - 2025 Dec):** Integrated secure payment gateways and localized SMS/Email OTP systems. Contributed to dynamic frontend interfaces and automated server maintenance.
+- **Software Engineer @ WebCeylon (Pvt) Ltd** *(Jan 2026 – Present)*
+  - Lead a team of 4 developers delivering concurrent enterprise platforms (ERP, HRIS, CRM, and Payroll), overseeing architecture decisions, code reviews, and release planning.
+  - Built and shipped the **eHRIS** companion mobile application (Flutter) supporting **10+ client companies** for real-time attendance tracking and mobile HR requests.
+  - Architected server-to-server API communication across separate production environments to centralize data flow and eliminate duplicate records.
+  - Built and maintained Linux/Docker server infrastructure and automated GitHub Actions CI/CD pipelines for zero-downtime deployments.
+- **Developer & Technical Trainer @ eSupport Technology** *(May 2025 – Dec 2025)*
+  - Promoted to mentor junior developers and interns on Laravel, Git workflows, and RESTful API integration practices while continuing hands-on production development.
+- **System Developer (Intern → Trainee Developer) @ eSupport Technology** *(Dec 2024 – May 2025)*
+  - Integrated secure payment gateways, third-party APIs, and automated Email OTP / localized SMS gateway workflows across live client applications.
+  - Built responsive frontend interfaces and automated routine server maintenance tasks.
 
-## 🧪 Research Experience
+## 🚀 Key Production Projects
 
-| Year | Project | Description |
-|------|---------|-------------|
-| 2024 | **Sri Lankan Agriculture Plant Disease Detection** | Developed a dual-classification CNN using Python and TensorFlow to identify plant species and detect leaf diseases. |
-| 2024 | **Identification of Bovine using Nose-prints** | Designed and trained a specialized CNN using TensorFlow for unique biometric recognition and tracking of cattle. |
+- 🏢 **[Enterprise HR & Payroll Management System (eHRIS)](https://ehris.lk)** — Multi-company HR & Payroll platform and companion Flutter Android app serving 10+ client organizations with automated payroll, attendance tracking, and RBAC.
+- 🏪 **[Cloud POS & Fixed Asset Management System (LuminaPOS)](https://pos.luminacode.lk)** — Cloud-deployed POS platform featuring a Fixed Asset Management module automating depreciation schedules and accounting journal entries.
+- 🔄 **Multi-Marketplace E-Commerce API Integration Engine** — RESTful APIs and background queue automation synchronizing real-time pricing and inventory across global e-commerce marketplaces (Amazon, eBay, Fnac, and others) with optimized MySQL queries for high-volume catalogs.
+- 🛍️ **[Multi-Vendor E-Commerce Platform (Headless)](https://jewellary.luminacode.lk)** — Decoupled headless multi-vendor marketplace built with Laravel REST APIs and Vue.js supporting per-vendor inventory and secure payment gateways.
+- 🤝 **[Comprehensive CRM Platform](https://crm.erpefs.com)** — Scalable CRM automating sales pipelines, client tracking, and real-time analytics with integrated SMS/Email follow-up APIs.
+- 🌐 **[Yaka.lk — Classifieds & Digital Marketplace](https://yaka.lk)** — Core backend architecture, RESTful APIs, and database optimizations powering a live classifieds web platform and its companion Flutter mobile app.
+- 💼 **[JobAds.lk — Job Portal Platform](https://jobads.lk)** — Engineered backend workflows including secure authentication, advanced search filtering, and automated job-matching email notifications.
 
-## 🚀 Key Projects
+## 🧪 Undergraduate Research
 
-### Enterprise & E-commerce Systems
-- 🏢 **Enterprise HR & Payroll Management System (eHRIS)** - Comprehensive system automating employee lifecycle management, salary calculations, and attendance tracking with secure RBAC. Now expanding into a mobile application.
-- 🛍️ **Multi-Vendor E-Commerce Platform (ECom)** - Scalable marketplace utilizing a headless architecture with Laravel and Vue.js.
-- 🏪 **Cloud-Deployed POS & Fixed Asset Management System (LuminaPOS)** - POS system featuring an advanced Fixed Asset Module for automated journal entries and depreciation.
-- 🤝 **Comprehensive CRM Platform** - Scalable solution automating sales pipelines and generating real-time data analytics, integrated with SMS/Email APIs.
-- 🌐 **Yaka.lk - Digital Web Platform** - Core development focusing on backend logic, scalable database architecture, and API integrations.
-- 💼 **Jobads.lk - Job Portal Application** - Engineered key backend functionalities, secure authentication workflows, and automated job matching algorithms.
-
-### AI & Machine Learning
-- 🤖 **Sentiment Analysis System** - NLP-based solution for identifying positive and negative feedback
-- 🌿 **Plant Disease Detection** - CNN-based identification system for Sri Lankan agriculture
-- 🐄 **Bovine Identification System** - CNN-based solution for cattle identification using unique nose-print patterns
-
-### Desktop Applications
-- 🏎 **Rent a Car System** - VB.NET application with online reservation capabilities
+| Year | Research Project | Summary |
+|------|------------------|---------|
+| 2024 | **Sri Lankan Agricultural Plant Disease Detection (CNN)** | Two-stage TensorFlow/OpenCV convolutional neural network classifying agricultural plant species and detecting leaf diseases for targeted diagnosis. |
+| 2024 | **Bovine Identification by Nose-Print Biometrics (CNN)** | Custom end-to-end CNN trained on 158 cattle classes (benchmarked against VGG16, ResNet50, and InceptionV3) for non-intrusive biometric livestock tracking. |
 
 ## 💻 Technical Skills
 
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+### Languages
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript_(ES6+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-### Frontend Technologies
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Backend Frameworks
+### Frameworks & Frontend
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Inertia.js](https://img.shields.io/badge/-Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 ### Databases
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCB2B?style=flat-square&logo=firebase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Cloud, DevOps & Tools
+### DevOps, Infrastructure & Tools
 ![Linux](https://img.shields.io/badge/-Linux_(Ubuntu)-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS_(EC2)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/-Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-### AI & Data Science
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
 ## 📈 GitHub Statistics
 
@@ -101,22 +90,16 @@ Dynamic and results-driven **Software Engineer** with a B.Sc. (Hons) in Computer
 ## 📫 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/nilanga-chandimal-19852a269" target="_blank">
-    <img src="https://img.shields.io/badge/-Linkedln-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+  <a href="https://linkedin.com/in/nilanga-chandimal" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://kaggle.com/nilangachandimal" target="_blank">
-    <img src="https://img.shields.io/badge/-Kaggle-%2320BEFF?style=for-the-badge&logo=kaggle&logoColor=white" target="_blank">
+  <a href="https://nilanga.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/-Portfolio-%23000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="mailto:nilangachandimal1111@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://wa.me/0770714587">
-    <img src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank">
+  <a href="https://wa.me/94770714587" target="_blank">
+    <img src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
-</div>
-
----
-
-<div align="center">
-  <b>Let's create something amazing together!</b>
 </div>
